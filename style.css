@@ -3,5 +3,52 @@ Secondary Color #780116
 Fonts #DB7C26 */
 
 *{
-    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+body{
+    background-color: #780116;
+
+}
+.header{
+    text-align: center;
+    color: #F7B538;
+}
+.main{
+    display: flex;
+    height: 70vh;
+    justify-content: center;
+    align-items: center;
+    color: #F7B538;
+}
+.input-buttons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5em;
+    margin-top: 10px;
+}
+.main-button{
+    background-color: #F7B538;
+    width: 100%;
+    height: 40px;
+    color: #780116;
+    border: none;
+    border: 1px solid rgb(37, 37, 37);
+    transition: all 300ms ease;
+}
+.main-button:hover{
+    transform: scale(1.1);
+    border: 2px solid black;
+    background-color: #f3a20d;
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.2);
+}
+.footer{
+    text-align: center;
+    color: #F7B538;
 }

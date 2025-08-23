@@ -22,3 +22,16 @@ The result (Win / Lose / Draw) is displayed on the screen.
 <li>Instant result display.</li>
 <li>Simple UI for quick play.</li>
 </ul>
+
+<h3>🛠️ Technologies Used</h3>
+<b>HTML5</b> – for structure.
+<b>CSS3</b> – for styling.
+<b>JavaScript (ES6)</b> – for logic and interactivity.
+
+<h3>📌 Future Improvements</h3>
+<ul>
+<li>Add a scoreboard to track wins, losses, and draws.</li>
+<li>Add sound effects for moves and results.</li>
+<li>Improve UI with animations and themed graphics.</li>
+<li>Implement best-of-3 or best-of-5 matches.</li>
+</ul>
